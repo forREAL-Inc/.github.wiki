@@ -3,17 +3,8 @@
 1. VScode
     - Clone web repo: https://github.com/forREAL-Inc/web
     - Install PostgreSQL by VScode>Extensions and typing it in or using the following link: https://marketplace.visualstudio.com/items?itemName=ckolkman.vscode-postgres
-2. pgAdmin 4
-    - Direct Download Link: https://ftp.postgresql.org/pub/pgadmin/pgadmin4/v8.7/macos/pgadmin4-8.7-arm64.dmg 
-    - If pgAdmin 4 does not open go to Finder>PostgreSQL16 and click “Get Info” on pgAdmin 4. Then select “Open Using Rosetta”
-    - Select "Add New Server" 
-        * Name: Database
-        * Host name/address: forreal-development.postgres.database.azure.com 
-        * Port: 5432
-        * Database: postgres
-        * Username: find in onboard channel
-        * Password: find in onboard channel
-3. Xcode
+
+2. Xcode
     - Make an Apple ID account in the settings using your-name@for-real-inc.com. 
     - Download from App Store. For the billing information select “None” for your credit card choice, enter an address, and then download.
     - Select iOS 17.5 Simulator and MacOS
@@ -29,7 +20,7 @@
         - The app should now appear on your phone
     - Going forward your device can build if its on the same wifi as your Mac without needing to be connected
  
-4. Homebrew
+3. Homebrew
   ```
   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 
@@ -40,4 +31,8 @@
   # NPM
   brew install npm
   ```
+
+4. Docker 
+https://www.docker.com/products/docker-desktop/
+
 5. Teams (optional)
