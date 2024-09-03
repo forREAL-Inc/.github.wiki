@@ -3,6 +3,11 @@
 1. VScode
     - Clone web repo: https://github.com/forREAL-Inc/web
 
+Run 
+
+`docker compose up`
+
+to verify everything is working.
 
 2. Xcode
     - Make an Apple ID account in the settings using your-name@for-real-inc.com. 
