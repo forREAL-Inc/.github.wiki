@@ -2,12 +2,11 @@
 ### Download
 1. VScode
     - Clone web repo: https://github.com/forREAL-Inc/web
-    - Install PostgreSQL by VScode>Extensions and typing it in or using the following link: https://marketplace.visualstudio.com/items?itemName=ckolkman.vscode-postgres
+
 
 2. Xcode
     - Make an Apple ID account in the settings using your-name@for-real-inc.com. 
     - Download from App Store. For the billing information select “None” for your credit card choice, enter an address, and then download.
-    - Select iOS 17.5 Simulator and MacOS
     - Clone iOS repo: https://github.com/forREAL-Inc/ios
     - Run build phone
         - Connect your phone to your computer using a cable. 
@@ -35,4 +34,4 @@
 4. Docker 
 https://www.docker.com/products/docker-desktop/
 
-5. Teams (optional)
+5. Teams
